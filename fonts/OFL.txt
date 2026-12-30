@@ -1,7 +1,4 @@
-papr-latin-*.woff2: modified version of Arimo (widened 3%, renamed).
-pretendard-regular.woff2: Pretendard, Copyright © 2023 Kil Hyung-jin
-
-Copyright 2026 The Arimo Project Authors (https://github.com/googlefonts/arimo)
+pretendard-regular.woff2: Pretendard, Copyright (c) 2023 Kil Hyung-jin
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
