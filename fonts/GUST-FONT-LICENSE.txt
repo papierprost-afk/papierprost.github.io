@@ -1,5 +1,5 @@
-papr-heros-400.woff2: modified version of TeX Gyre Heros Regular 2.004
-(widened 3%, vertical metrics adjusted, subset, renamed).
+papr-heros-105-400.woff2, papr-heros-105-500.woff2: modified versions of TeX Gyre Heros Regular 2.004
+(widened 5%, 500 also emboldened, vertical metrics adjusted, subset, renamed).
 Original: Copyright 2006, 2009 for TeX Gyre extensions by B. Jackowski and J.M. Nowacki.
 Original source: https://ctan.org/pkg/tex-gyre-heros
 
