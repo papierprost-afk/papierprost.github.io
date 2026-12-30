@@ -23,6 +23,31 @@
     -->
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Karla:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
+        /* 아이폰·맥이 아닌 기기에서만 쓰는 폰트 */
+        @font-face {
+            font-family: 'Papr Latin';  /* 영어: Arimo를 가로로 3% 넓힌 버전 */
+            src: url('fonts/papr-latin-400.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+            unicode-range: U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+        }
+
+        @font-face {
+            font-family: 'Papr Latin';  /* 영어: Arimo를 가로로 3% 넓힌 버전 */
+            src: url('fonts/papr-latin-500.woff2') format('woff2');
+            font-weight: 500;
+            font-display: swap;
+            unicode-range: U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+        }
+
+        @font-face {
+            font-family: 'Papr Korean';  /* 한글: Pretendard */
+            src: url('fonts/pretendard-regular.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+            unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3;
+        }
+
         :root {
             --bg-cream: #f9f6f0;
             --text-dark: #2a2520;
@@ -165,7 +190,7 @@
             font-family: '새폰트이름', serif;
             예: font-family: 'Playfair Display', serif;
             */
-            font-family: 'Helvetica Neue', Helvetica, sans-serif;
+            font-family: 'Helvetica Neue', 'Papr Latin', 'Apple SD Gothic Neo', 'Papr Korean', Helvetica, sans-serif;
             font-size: 0.95rem;
             color: #808080;
             font-style: normal;
@@ -213,7 +238,7 @@
             border-radius: 0;
             text-decoration: none;
             color: var(--text-dark);
-            font-family: 'Helvetica Neue', 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+            font-family: 'Helvetica Neue', 'Papr Latin', 'Apple SD Gothic Neo', 'Papr Korean', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
             font-weight: 400;
             font-size: calc(0.95rem - 1pt);
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
